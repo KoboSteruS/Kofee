@@ -8,5 +8,9 @@ export default defineConfig({
     host: '0.0.0.0',
     port: Number(process.env.PORT) || 4173,
     strictPort: false,
+    allowedHosts: [
+      'kofee.onrender.com',
+      '.onrender.com', // разрешаем все поддомены render.com
+    ],
   },
 })
